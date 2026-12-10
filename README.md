@@ -1,6 +1,6 @@
 # Autonomous Trash-Gathering Car
 
-**1st place, CIJE Hackathon [Verify: 2024 or 2025]** · Built in 5 hours
+**1st place, CIJE Hackathon 2025** · Built in 5 hours
 
 An autonomous car that finds mini green trash bins with an AI camera, drives to them, and collects them with no human input.
 
